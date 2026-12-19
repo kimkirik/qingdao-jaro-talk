@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">칭다오 자로회화</string>
+    <string name="title_activity_main">칭다오 자로회화</string>
+    <string name="package_name">com.kirik.qingdaojaro</string>
+    <string name="custom_url_scheme">com.kirik.qingdaojaro</string>
+</resources>

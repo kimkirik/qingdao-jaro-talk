@@ -1,0 +1,6 @@
+{
+  "appId": "com.kirik.qingdaojaro",
+  "appName": "칭다오 자로회화",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#FFFFFF" }
+}
